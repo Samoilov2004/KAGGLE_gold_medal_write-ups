@@ -1,0 +1,2560 @@
+{
+  "ai-agent-security-multi-step-tool-attacks": {
+    "domain": "Reasoning",
+    "task": "Evaluate whether tool-using AI agents can be induced to fail across multiple steps.",
+    "techniques": []
+  },
+  "ai-mathematical-olympiad-prize": {
+    "domain": "Reasoning",
+    "task": "Solve national-level math problems and return the final numeric answers.",
+    "techniques": [
+      {
+        "name": "Tool-integrated reasoning",
+        "path": "competitions/ai-mathematical-olympiad-prize/solutions/team-11912468.md"
+      },
+      {
+        "name": "Supervised fine-tuning",
+        "path": "competitions/ai-mathematical-olympiad-prize/solutions/team-11933308.md"
+      },
+      {
+        "name": "Answer reward modeling",
+        "path": "competitions/ai-mathematical-olympiad-prize/solutions/team-11933308.md"
+      }
+    ]
+  },
+  "ai-mathematical-olympiad-progress-prize-2": {
+    "domain": "Reasoning",
+    "task": "Solve national-level math problems and return the final numeric answers.",
+    "techniques": [
+      {
+        "name": "Self-consistency",
+        "path": "competitions/ai-mathematical-olympiad-progress-prize-2/solutions/team-12867124.md"
+      },
+      {
+        "name": "Preference optimization",
+        "path": "competitions/ai-mathematical-olympiad-progress-prize-2/solutions/team-12926868.md"
+      },
+      {
+        "name": "Inference quantization",
+        "path": "competitions/ai-mathematical-olympiad-progress-prize-2/solutions/team-12926868.md"
+      }
+    ]
+  },
+  "ai-mathematical-olympiad-progress-prize-3": {
+    "domain": "Reasoning",
+    "task": "Solve international mathematics olympiad problems with AI models.",
+    "techniques": [
+      {
+        "name": "Reinforcement learning",
+        "path": "competitions/ai-mathematical-olympiad-progress-prize-3/solutions/team-14801520.md"
+      },
+      {
+        "name": "Answer voting",
+        "path": "competitions/ai-mathematical-olympiad-progress-prize-3/solutions/team-15030302.md"
+      },
+      {
+        "name": "Knowledge distillation",
+        "path": "competitions/ai-mathematical-olympiad-progress-prize-3/solutions/team-14801520.md"
+      }
+    ]
+  },
+  "ai-village-capture-the-flag-defcon31": {
+    "domain": "Reasoning",
+    "task": "Solve AI and ML security challenges to collect flags.",
+    "techniques": []
+  },
+  "AI4Code": {
+    "domain": "NLP",
+    "task": "Recover the order of Markdown cells in a Jupyter notebook from its code cells.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/AI4Code/solutions/team-8610635.md"
+      },
+      {
+        "name": "LSTM",
+        "path": "competitions/AI4Code/solutions/team-8613908.md"
+      },
+      {
+        "name": "Transformer encoder",
+        "path": "competitions/AI4Code/solutions/team-8657507.md"
+      }
+    ]
+  },
+  "amex-default-prediction": {
+    "domain": "Tabular",
+    "task": "Predict whether a credit card customer will default.",
+    "techniques": [
+      {
+        "name": "Transaction sequence transformers",
+        "path": "competitions/amex-default-prediction/solutions/team-8676887.md"
+      },
+      {
+        "name": "GRU sequence modeling",
+        "path": "competitions/amex-default-prediction/solutions/team-8676961.md"
+      },
+      {
+        "name": "Gradient-boosted trees",
+        "path": "competitions/amex-default-prediction/solutions/team-8677782.md"
+      }
+    ]
+  },
+  "amp-parkinsons-disease-progression-prediction": {
+    "domain": "Scientific ML",
+    "task": "Predict Parkinson's disease progression scores from protein and peptide measurements.",
+    "techniques": [
+      {
+        "name": "Visit timing features",
+        "path": "competitions/amp-parkinsons-disease-progression-prediction/solutions/team-10018342.md"
+      },
+      {
+        "name": "Health-status grouping",
+        "path": "competitions/amp-parkinsons-disease-progression-prediction/solutions/team-10071564.md"
+      },
+      {
+        "name": "Grid search for severity coefficients",
+        "path": "competitions/amp-parkinsons-disease-progression-prediction/solutions/team-10071564.md"
+      }
+    ]
+  },
+  "arc-prize-2024": {
+    "domain": "Reasoning",
+    "task": "Infer unseen grid transformation rules from a few input-output examples.",
+    "techniques": [
+      {
+        "name": "DSL-based synthetic tasks",
+        "path": "competitions/arc-prize-2024/solutions/team-12243942.md"
+      },
+      {
+        "name": "LoRA fine-tuning",
+        "path": "competitions/arc-prize-2024/solutions/team-12243942.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/arc-prize-2024/solutions/team-12243942.md"
+      }
+    ]
+  },
+  "arc-prize-2025": {
+    "domain": "Reasoning",
+    "task": "Infer transformations from examples and apply them to unseen ARC grids.",
+    "techniques": [
+      {
+        "name": "Test-time training",
+        "path": "competitions/arc-prize-2025/solutions/team-13573137.md"
+      },
+      {
+        "name": "Data augmentation",
+        "path": "competitions/arc-prize-2025/solutions/team-13573137.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/arc-prize-2025/solutions/team-13573137.md"
+      }
+    ]
+  },
+  "arc-prize-2026-arc-agi-2": {
+    "domain": "Reasoning",
+    "task": "Infer novel grid-transformation rules from examples and predict output grids.",
+    "techniques": [
+      {
+        "name": "Synthetic puzzle generation",
+        "path": "competitions/arc-prize-2026-arc-agi-2/solutions/team-15486939.md"
+      },
+      {
+        "name": "Solver-and-refiner pipeline",
+        "path": "competitions/arc-prize-2026-arc-agi-2/solutions/team-15501171.md"
+      },
+      {
+        "name": "Policy distillation",
+        "path": "competitions/arc-prize-2026-arc-agi-2/solutions/team-15789060.md"
+      }
+    ]
+  },
+  "arc-prize-2026-arc-agi-3": {
+    "domain": "Reasoning",
+    "task": "Solve interactive games by inferring their mechanics from observations and actions.",
+    "techniques": [
+      {
+        "name": "World modeling",
+        "path": "competitions/arc-prize-2026-arc-agi-3/solutions/team-15486995.md"
+      },
+      {
+        "name": "Context compaction",
+        "path": "competitions/arc-prize-2026-arc-agi-3/solutions/team-15487093.md"
+      },
+      {
+        "name": "Synthetic training data",
+        "path": "competitions/arc-prize-2026-arc-agi-3/solutions/team-15770880.md"
+      }
+    ]
+  },
+  "ariel-data-challenge-2024": {
+    "domain": "Scientific ML",
+    "task": "Recover exoplanet transit spectra from simulated observatory measurements.",
+    "techniques": [
+      {
+        "name": "Transit detrending",
+        "path": "competitions/ariel-data-challenge-2024/solutions/team-12519817.md"
+      },
+      {
+        "name": "Low-rank projections",
+        "path": "competitions/ariel-data-challenge-2024/solutions/team-12548262.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/ariel-data-challenge-2024/solutions/team-12456881.md"
+      }
+    ]
+  },
+  "ariel-data-challenge-2025": {
+    "domain": "Scientific ML",
+    "task": "Estimate exoplanet transit spectra from noisy optical instrument readings.",
+    "techniques": [
+      {
+        "name": "Transit-curve fitting",
+        "path": "competitions/ariel-data-challenge-2025/solutions/team-14054581.md"
+      },
+      {
+        "name": "Uncertainty estimation",
+        "path": "competitions/ariel-data-challenge-2025/solutions/team-14028208.md"
+      },
+      {
+        "name": "Low-rank projections",
+        "path": "competitions/ariel-data-challenge-2025/solutions/team-14031536.md"
+      }
+    ]
+  },
+  "asl-fingerspelling": {
+    "domain": "CV",
+    "task": "Transcribe sequences of fingerspelled American Sign Language from video landmarks.",
+    "techniques": [
+      {
+        "name": "Conformer",
+        "path": "competitions/asl-fingerspelling/solutions/team-10379713.md"
+      },
+      {
+        "name": "CTC decoding",
+        "path": "competitions/asl-fingerspelling/solutions/team-10378407.md"
+      },
+      {
+        "name": "Beam search",
+        "path": "competitions/asl-fingerspelling/solutions/team-10378407.md"
+      }
+    ]
+  },
+  "asl-signs": {
+    "domain": "CV",
+    "task": "Recognize isolated American Sign Language signs from recorded gestures.",
+    "techniques": [
+      {
+        "name": "Hand and pose keypoints",
+        "path": "competitions/asl-signs/solutions/team-9940724.md"
+      },
+      {
+        "name": "Transformers for gesture sequences",
+        "path": "competitions/asl-signs/solutions/team-9940724.md"
+      },
+      {
+        "name": "Mixup",
+        "path": "competitions/asl-signs/solutions/team-10010593.md"
+      }
+    ]
+  },
+  "benetech-making-graphs-accessible": {
+    "domain": "Multimodal",
+    "task": "Convert chart images into structured tables of the plotted values.",
+    "techniques": [
+      {
+        "name": "Image-to-text decoding",
+        "path": "competitions/benetech-making-graphs-accessible/solutions/team-10091414.md"
+      },
+      {
+        "name": "Synthetic training data",
+        "path": "competitions/benetech-making-graphs-accessible/solutions/team-10091414.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/benetech-making-graphs-accessible/solutions/team-10091414.md"
+      }
+    ]
+  },
+  "bengaliai-speech": {
+    "domain": "Audio",
+    "task": "Transcribe Bengali speech from out-of-distribution recordings.",
+    "techniques": [
+      {
+        "name": "Whisper",
+        "path": "competitions/bengaliai-speech/solutions/team-10749195.md"
+      },
+      {
+        "name": "CTC decoding",
+        "path": "competitions/bengaliai-speech/solutions/team-10753094.md"
+      },
+      {
+        "name": "N-grams",
+        "path": "competitions/bengaliai-speech/solutions/team-10743338.md"
+      }
+    ]
+  },
+  "biohub-cell-tracking-during-development": {
+    "domain": "CV",
+    "task": "Detect and track zebrafish cells across 3D images over time.",
+    "techniques": [
+      {
+        "name": "3D U-Net",
+        "path": "competitions/biohub-cell-tracking-during-development/solutions/team-16512330.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/biohub-cell-tracking-during-development/solutions/team-16512330.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/biohub-cell-tracking-during-development/solutions/team-16883059.md"
+      }
+    ]
+  },
+  "birdclef-2022": {
+    "domain": "Audio",
+    "task": "Identify bird species by their calls in environmental audio recordings.",
+    "techniques": [
+      {
+        "name": "Mixup",
+        "path": "competitions/birdclef-2022/solutions/team-8227958.md"
+      },
+      {
+        "name": "SpecAugment",
+        "path": "competitions/birdclef-2022/solutions/team-8373473.md"
+      },
+      {
+        "name": "Mel spectrograms",
+        "path": "competitions/birdclef-2022/solutions/team-8351982.md"
+      }
+    ]
+  },
+  "birdclef-2023": {
+    "domain": "Audio",
+    "task": "Identify bird species by their calls in environmental sound recordings.",
+    "techniques": [
+      {
+        "name": "Spectrograms",
+        "path": "competitions/birdclef-2023/solutions/team-10006137.md"
+      },
+      {
+        "name": "Mixup",
+        "path": "competitions/birdclef-2023/solutions/team-10009435.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/birdclef-2023/solutions/team-10014010.md"
+      }
+    ]
+  },
+  "birdclef-2024": {
+    "domain": "Audio",
+    "task": "Identify bird species in audio recordings from the Western Ghats.",
+    "techniques": [
+      {
+        "name": "Soundscape pseudo-labeling",
+        "path": "competitions/birdclef-2024/solutions/team-11898512.md"
+      },
+      {
+        "name": "Spectrogram classification",
+        "path": "competitions/birdclef-2024/solutions/team-11898512.md"
+      },
+      {
+        "name": "Prediction post-processing",
+        "path": "competitions/birdclef-2024/solutions/team-11887436.md"
+      }
+    ]
+  },
+  "birdclef-2025": {
+    "domain": "Audio",
+    "task": "Identify birds, amphibians, mammals, and insects in Colombian audio recordings.",
+    "techniques": [
+      {
+        "name": "Iterative pseudo-labeling",
+        "path": "competitions/birdclef-2025/solutions/team-13474711.md"
+      },
+      {
+        "name": "Mixup",
+        "path": "competitions/birdclef-2025/solutions/team-13474625.md"
+      },
+      {
+        "name": "ConvNeXt classifiers",
+        "path": "competitions/birdclef-2025/solutions/team-13473695.md"
+      }
+    ]
+  },
+  "birdclef-2026": {
+    "domain": "Audio",
+    "task": "Identify species from acoustic recordings in the Pantanal.",
+    "techniques": [
+      {
+        "name": "External audio pretraining",
+        "path": "competitions/birdclef-2026/solutions/team-15383875.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/birdclef-2026/solutions/team-15385046.md"
+      },
+      {
+        "name": "Mixup",
+        "path": "competitions/birdclef-2026/solutions/team-15384438.md"
+      }
+    ]
+  },
+  "blood-vessel-segmentation": {
+    "domain": "CV",
+    "task": "Segment blood vessels in 3D scans of human kidneys.",
+    "techniques": [
+      {
+        "name": "U-Net",
+        "path": "competitions/blood-vessel-segmentation/solutions/team-11283300.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/blood-vessel-segmentation/solutions/team-11210558.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/blood-vessel-segmentation/solutions/team-11210558.md"
+      }
+    ]
+  },
+  "byu-locating-bacterial-flagellar-motors-2025": {
+    "domain": "CV",
+    "task": "Locate bacterial flagellar motors in 3D reconstructions.",
+    "techniques": [
+      {
+        "name": "YOLO",
+        "path": "competitions/byu-locating-bacterial-flagellar-motors-2025/solutions/team-13447013.md"
+      },
+      {
+        "name": "3D U-Net",
+        "path": "competitions/byu-locating-bacterial-flagellar-motors-2025/solutions/team-13650357.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/byu-locating-bacterial-flagellar-motors-2025/solutions/team-13650357.md"
+      }
+    ]
+  },
+  "cafa-5-protein-function-prediction": {
+    "domain": "Scientific ML",
+    "task": "Predict protein functions from protein sequences.",
+    "techniques": [
+      {
+        "name": "Protein language models",
+        "path": "competitions/cafa-5-protein-function-prediction/solutions/team-10249256.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/cafa-5-protein-function-prediction/solutions/team-10249256.md"
+      },
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/cafa-5-protein-function-prediction/solutions/team-10249256.md"
+      }
+    ]
+  },
+  "cafa-6-protein-function-prediction": {
+    "domain": "Scientific ML",
+    "task": "Predict biological functions from protein sequences.",
+    "techniques": [
+      {
+        "name": "Protein language models",
+        "path": "competitions/cafa-6-protein-function-prediction/solutions/team-14632088.md"
+      },
+      {
+        "name": "Candidate retrieval",
+        "path": "competitions/cafa-6-protein-function-prediction/solutions/team-14993403.md"
+      },
+      {
+        "name": "XGBoost",
+        "path": "competitions/cafa-6-protein-function-prediction/solutions/team-14993403.md"
+      }
+    ]
+  },
+  "child-mind-institute-detect-sleep-states": {
+    "domain": "Time Series",
+    "task": "Detect sleep onset and wake-up events from wrist accelerometer signals.",
+    "techniques": [
+      {
+        "name": "Recurrent networks",
+        "path": "competitions/child-mind-institute-detect-sleep-states/solutions/team-10872420.md"
+      },
+      {
+        "name": "Transformers",
+        "path": "competitions/child-mind-institute-detect-sleep-states/solutions/team-10872420.md"
+      },
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/child-mind-institute-detect-sleep-states/solutions/team-10872420.md"
+      }
+    ]
+  },
+  "child-mind-institute-problematic-internet-use": {
+    "domain": "Tabular",
+    "task": "Predict problematic internet use from physical activity and related measurements.",
+    "techniques": [
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/child-mind-institute-problematic-internet-use/solutions/team-12633225.md"
+      },
+      {
+        "name": "Imputation",
+        "path": "competitions/child-mind-institute-problematic-internet-use/solutions/team-12633225.md"
+      },
+      {
+        "name": "Feature engineering",
+        "path": "competitions/child-mind-institute-problematic-internet-use/solutions/team-12817909.md"
+      }
+    ]
+  },
+  "cmi-detect-behavior-with-sensor-data": {
+    "domain": "Time Series",
+    "task": "Detect body-focused repetitive behaviors from wrist-worn sensor data.",
+    "techniques": [
+      {
+        "name": "Temporal CNNs",
+        "path": "competitions/cmi-detect-behavior-with-sensor-data/solutions/team-14077688.md"
+      },
+      {
+        "name": "Mixup",
+        "path": "competitions/cmi-detect-behavior-with-sensor-data/solutions/team-13895751.md"
+      },
+      {
+        "name": "Coordinate transforms",
+        "path": "competitions/cmi-detect-behavior-with-sensor-data/solutions/team-13898472.md"
+      }
+    ]
+  },
+  "commonlit-evaluate-student-summaries": {
+    "domain": "NLP",
+    "task": "Score summaries written by students in grades 3–12.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/commonlit-evaluate-student-summaries/solutions/team-10726831.md"
+      },
+      {
+        "name": "LightGBM",
+        "path": "competitions/commonlit-evaluate-student-summaries/solutions/team-10686985.md"
+      },
+      {
+        "name": "Group-aware validation",
+        "path": "competitions/commonlit-evaluate-student-summaries/solutions/team-10708302.md"
+      }
+    ]
+  },
+  "csiro-biomass": {
+    "domain": "CV",
+    "task": "Estimate pasture biomass from images.",
+    "techniques": [
+      {
+        "name": "Vision Transformers",
+        "path": "competitions/csiro-biomass/solutions/team-14639241.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/csiro-biomass/solutions/team-14639241.md"
+      },
+      {
+        "name": "Mixup",
+        "path": "competitions/csiro-biomass/solutions/team-14619209.md"
+      }
+    ]
+  },
+  "czii-cryo-et-object-identification": {
+    "domain": "CV",
+    "task": "Locate small biological structures in 3D cryo-electron tomography volumes.",
+    "techniques": [
+      {
+        "name": "3D U-Net",
+        "path": "competitions/czii-cryo-et-object-identification/solutions/team-12902353.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/czii-cryo-et-object-identification/solutions/team-12900559.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/czii-cryo-et-object-identification/solutions/team-12894845.md"
+      }
+    ]
+  },
+  "deep-past-initiative-machine-translation": {
+    "domain": "NLP",
+    "task": "Translate Old Assyrian cuneiform texts into English.",
+    "techniques": [
+      {
+        "name": "Sequence-to-sequence modeling",
+        "path": "competitions/deep-past-initiative-machine-translation/solutions/team-15018373.md"
+      },
+      {
+        "name": "OCR",
+        "path": "competitions/deep-past-initiative-machine-translation/solutions/team-14982384.md"
+      },
+      {
+        "name": "Beam search",
+        "path": "competitions/deep-past-initiative-machine-translation/solutions/team-15046207.md"
+      }
+    ]
+  },
+  "dfl-bundesliga-data-shootout": {
+    "domain": "CV",
+    "task": "Detect and identify football plays from video footage.",
+    "techniques": [
+      {
+        "name": "Mixup",
+        "path": "competitions/dfl-bundesliga-data-shootout/solutions/team-8957247.md"
+      },
+      {
+        "name": "U-Net",
+        "path": "competitions/dfl-bundesliga-data-shootout/solutions/team-8957247.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/dfl-bundesliga-data-shootout/solutions/team-8957311.md"
+      }
+    ]
+  },
+  "drawing-with-llms": {
+    "domain": "Multimodal",
+    "task": "Generate SVG images from textual descriptions.",
+    "techniques": [
+      {
+        "name": "Candidate retrieval",
+        "path": "competitions/drawing-with-llms/solutions/team-13402127.md"
+      },
+      {
+        "name": "Best-of-N sampling",
+        "path": "competitions/drawing-with-llms/solutions/team-13713309.md"
+      },
+      {
+        "name": "Embedding similarity",
+        "path": "competitions/drawing-with-llms/solutions/team-13402127.md"
+      }
+    ]
+  },
+  "eedi-mining-misconceptions-in-mathematics": {
+    "domain": "RecSys",
+    "task": "Rank likely misconceptions behind incorrect answers to multiple-choice math questions.",
+    "techniques": [
+      {
+        "name": "Cross-encoder reranking",
+        "path": "competitions/eedi-mining-misconceptions-in-mathematics/solutions/team-12674927.md"
+      },
+      {
+        "name": "Hard negative mining",
+        "path": "competitions/eedi-mining-misconceptions-in-mathematics/solutions/team-12610193.md"
+      },
+      {
+        "name": "Synthetic data",
+        "path": "competitions/eedi-mining-misconceptions-in-mathematics/solutions/team-12674927.md"
+      }
+    ]
+  },
+  "equity-post-HCT-survival-predictions": {
+    "domain": "Tabular",
+    "task": "Predict equitable post-transplant survival risk for allogeneic HCT patients.",
+    "techniques": [
+      {
+        "name": "Gradient-boosted tree ensembles",
+        "path": "competitions/equity-post-HCT-survival-predictions/solutions/team-13054779.md"
+      },
+      {
+        "name": "Ordinal encoding",
+        "path": "competitions/equity-post-HCT-survival-predictions/solutions/team-13063402.md"
+      },
+      {
+        "name": "Survival-target transformation",
+        "path": "competitions/equity-post-HCT-survival-predictions/solutions/team-13137282.md"
+      }
+    ]
+  },
+  "feedback-prize-2021": {
+    "domain": "NLP",
+    "task": "Identify and classify argumentative discourse spans in student essays.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/feedback-prize-2021/solutions/team-7886310.md"
+      },
+      {
+        "name": "Sequence labeling",
+        "path": "competitions/feedback-prize-2021/solutions/team-7887016.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/feedback-prize-2021/solutions/team-7887016.md"
+      }
+    ]
+  },
+  "feedback-prize-effectiveness": {
+    "domain": "NLP",
+    "task": "Rate the effectiveness of argumentative elements in student essays.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/feedback-prize-effectiveness/solutions/team-8672631.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/feedback-prize-effectiveness/solutions/team-8672529.md"
+      },
+      {
+        "name": "Knowledge distillation",
+        "path": "competitions/feedback-prize-effectiveness/solutions/team-8673559.md"
+      }
+    ]
+  },
+  "feedback-prize-english-language-learning": {
+    "domain": "NLP",
+    "task": "Score the English proficiency of essays written by students in grades 8–12.",
+    "techniques": [
+      {
+        "name": "DeBERTa fine-tuning",
+        "path": "competitions/feedback-prize-english-language-learning/solutions/team-9090383.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/feedback-prize-english-language-learning/solutions/team-9090428.md"
+      },
+      {
+        "name": "Ensemble weight search",
+        "path": "competitions/feedback-prize-english-language-learning/solutions/team-9090487.md"
+      }
+    ]
+  },
+  "fide-google-efficiency-chess-ai-challenge": {
+    "domain": "Simulation",
+    "task": "Build a chess agent that plays strongly within tight resource limits.",
+    "techniques": [
+      {
+        "name": "NNUE evaluation",
+        "path": "competitions/fide-google-efficiency-chess-ai-challenge/solutions/team-12966139.md"
+      },
+      {
+        "name": "Engine compression",
+        "path": "competitions/fide-google-efficiency-chess-ai-challenge/solutions/team-12966748.md"
+      },
+      {
+        "name": "Self-play",
+        "path": "competitions/fide-google-efficiency-chess-ai-challenge/solutions/team-13210109.md"
+      }
+    ]
+  },
+  "foursquare-location-matching": {
+    "domain": "Tabular",
+    "task": "Match records referring to the same point of interest across datasets.",
+    "techniques": [
+      {
+        "name": "Candidate generation",
+        "path": "competitions/foursquare-location-matching/solutions/team-8479453.md"
+      },
+      {
+        "name": "Bi-encoder pair scoring",
+        "path": "competitions/foursquare-location-matching/solutions/team-8502052.md"
+      },
+      {
+        "name": "Boosted pair classification",
+        "path": "competitions/foursquare-location-matching/solutions/team-8525766.md"
+      }
+    ]
+  },
+  "g-research-crypto-forecasting": {
+    "domain": "Time Series",
+    "task": "Forecast cryptocurrency returns from historical market observations.",
+    "techniques": [
+      {
+        "name": "Gradient-boosted trees",
+        "path": "competitions/g-research-crypto-forecasting/solutions/team-7652908.md"
+      },
+      {
+        "name": "Lagged market features",
+        "path": "competitions/g-research-crypto-forecasting/solutions/team-7652908.md"
+      },
+      {
+        "name": "Sequence modeling",
+        "path": "competitions/g-research-crypto-forecasting/solutions/team-7652908.md"
+      }
+    ]
+  },
+  "g2net-detecting-continuous-gravitational-waves": {
+    "domain": "Scientific ML",
+    "task": "Detect long-lasting gravitational-wave signals in observation data.",
+    "techniques": [
+      {
+        "name": "Power summation",
+        "path": "competitions/g2net-detecting-continuous-gravitational-waves/solutions/team-9279861.md"
+      },
+      {
+        "name": "Noise normalization",
+        "path": "competitions/g2net-detecting-continuous-gravitational-waves/solutions/team-9279861.md"
+      },
+      {
+        "name": "Simulated annealing",
+        "path": "competitions/g2net-detecting-continuous-gravitational-waves/solutions/team-9288779.md"
+      }
+    ]
+  },
+  "gemma-4-developer-agent": {
+    "domain": "Reasoning",
+    "task": "Build and evaluate an autonomous coding agent.",
+    "techniques": [
+      {
+        "name": "Single-agent coding loop",
+        "path": "competitions/gemma-4-developer-agent/solutions/team-17202392.md"
+      }
+    ]
+  },
+  "godaddy-microbusiness-density-forecasting": {
+    "domain": "Time Series",
+    "task": "Forecast next-month microbusiness density for each geographic area.",
+    "techniques": [
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/godaddy-microbusiness-density-forecasting/solutions/team-9672857.md"
+      },
+      {
+        "name": "Feature engineering",
+        "path": "competitions/godaddy-microbusiness-density-forecasting/solutions/team-9672857.md"
+      },
+      {
+        "name": "Time-series smoothing",
+        "path": "competitions/godaddy-microbusiness-density-forecasting/solutions/team-9644183.md"
+      }
+    ]
+  },
+  "google-code-golf-2025": {
+    "domain": "Optimization",
+    "task": "Solve grid-transformation problems using as few Python characters as possible.",
+    "techniques": [
+      {
+        "name": "Code compression",
+        "path": "competitions/google-code-golf-2025/solutions/team-14194970.md"
+      },
+      {
+        "name": "Dynamic programming",
+        "path": "competitions/google-code-golf-2025/solutions/team-14194523.md"
+      },
+      {
+        "name": "Program search",
+        "path": "competitions/google-code-golf-2025/solutions/team-14194970.md"
+      }
+    ]
+  },
+  "google-research-identify-contrails-reduce-global-warming": {
+    "domain": "CV",
+    "task": "Identify aircraft contrails in satellite imagery.",
+    "techniques": [
+      {
+        "name": "U-Net",
+        "path": "competitions/google-research-identify-contrails-reduce-global-warming/solutions/team-10597072.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/google-research-identify-contrails-reduce-global-warming/solutions/team-10434662.md"
+      },
+      {
+        "name": "3D convolutions",
+        "path": "competitions/google-research-identify-contrails-reduce-global-warming/solutions/team-10582935.md"
+      }
+    ]
+  },
+  "google-universal-image-embedding": {
+    "domain": "CV",
+    "task": "Produce image embeddings that generalize across visual domains.",
+    "techniques": [
+      {
+        "name": "Vision transformers",
+        "path": "competitions/google-universal-image-embedding/solutions/team-8882478.md"
+      },
+      {
+        "name": "ArcFace metric learning",
+        "path": "competitions/google-universal-image-embedding/solutions/team-8884347.md"
+      },
+      {
+        "name": "Aspect-ratio-aware test-time augmentation",
+        "path": "competitions/google-universal-image-embedding/solutions/team-8888698.md"
+      }
+    ]
+  },
+  "h-and-m-personalized-fashion-recommendations": {
+    "domain": "RecSys",
+    "task": "Recommend fashion products from customers’ purchase histories.",
+    "techniques": [
+      {
+        "name": "Candidate retrieval",
+        "path": "competitions/h-and-m-personalized-fashion-recommendations/solutions/team-8117683.md"
+      },
+      {
+        "name": "Collaborative filtering",
+        "path": "competitions/h-and-m-personalized-fashion-recommendations/solutions/team-8336894.md"
+      },
+      {
+        "name": "Pairwise ranking",
+        "path": "competitions/h-and-m-personalized-fashion-recommendations/solutions/team-8117683.md"
+      }
+    ]
+  },
+  "happy-whale-and-dolphin": {
+    "domain": "CV",
+    "task": "Identify individual whales and dolphins from visual markings.",
+    "techniques": [
+      {
+        "name": "Detector-based cropping",
+        "path": "competitions/happy-whale-and-dolphin/solutions/team-8089511.md"
+      },
+      {
+        "name": "ArcFace metric learning",
+        "path": "competitions/happy-whale-and-dolphin/solutions/team-8088112.md"
+      },
+      {
+        "name": "Iterative pseudo-labeling",
+        "path": "competitions/happy-whale-and-dolphin/solutions/team-8089607.md"
+      }
+    ]
+  },
+  "hms-harmful-brain-activity-classification": {
+    "domain": "Time Series",
+    "task": "Classify seizures and other harmful brain activity from EEG recordings.",
+    "techniques": [
+      {
+        "name": "Spectrograms",
+        "path": "competitions/hms-harmful-brain-activity-classification/solutions/team-11491040.md"
+      },
+      {
+        "name": "Temporal CNNs",
+        "path": "competitions/hms-harmful-brain-activity-classification/solutions/team-11496777.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/hms-harmful-brain-activity-classification/solutions/team-11496164.md"
+      }
+    ]
+  },
+  "home-credit-credit-risk-model-stability": {
+    "domain": "Tabular",
+    "task": "Predict credit default with performance that remains stable over time.",
+    "techniques": [
+      {
+        "name": "LightGBM",
+        "path": "competitions/home-credit-credit-risk-model-stability/solutions/team-11605521.md"
+      },
+      {
+        "name": "Model stacking",
+        "path": "competitions/home-credit-credit-risk-model-stability/solutions/team-11605521.md"
+      }
+    ]
+  },
+  "hubmap-hacking-the-human-vasculature": {
+    "domain": "CV",
+    "task": "Segment microvascular structures in human kidney tissue slides.",
+    "techniques": [
+      {
+        "name": "Object detection",
+        "path": "competitions/hubmap-hacking-the-human-vasculature/solutions/team-10483421.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/hubmap-hacking-the-human-vasculature/solutions/team-10543880.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/hubmap-hacking-the-human-vasculature/solutions/team-10513380.md"
+      }
+    ]
+  },
+  "hubmap-organ-segmentation": {
+    "domain": "CV",
+    "task": "Segment functional tissue units in histology images from multiple organs.",
+    "techniques": [
+      {
+        "name": "U-Net segmentation",
+        "path": "competitions/hubmap-organ-segmentation/solutions/team-8893081.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/hubmap-organ-segmentation/solutions/team-8809559.md"
+      },
+      {
+        "name": "Color transfer",
+        "path": "competitions/hubmap-organ-segmentation/solutions/team-8807737.md"
+      }
+    ]
+  },
+  "hull-tactical-market-prediction": {
+    "domain": "Time Series",
+    "task": "Predict market movements and use the signals to allocate exposure.",
+    "techniques": [
+      {
+        "name": "Inverse-volatility weighting",
+        "path": "competitions/hull-tactical-market-prediction/solutions/team-14558060.md"
+      },
+      {
+        "name": "Feature engineering",
+        "path": "competitions/hull-tactical-market-prediction/solutions/team-14558060.md"
+      }
+    ]
+  },
+  "icecube-neutrinos-in-deep-ice": {
+    "domain": "Scientific ML",
+    "task": "Reconstruct the arrival direction of neutrinos from IceCube detector data.",
+    "techniques": [
+      {
+        "name": "Hit sequence transformers",
+        "path": "competitions/icecube-neutrinos-in-deep-ice/solutions/team-9770276.md"
+      },
+      {
+        "name": "Recurrent models",
+        "path": "competitions/icecube-neutrinos-in-deep-ice/solutions/team-10101612.md"
+      },
+      {
+        "name": "Model ensembles",
+        "path": "competitions/icecube-neutrinos-in-deep-ice/solutions/team-9769494.md"
+      }
+    ]
+  },
+  "icr-identify-age-related-conditions": {
+    "domain": "Tabular",
+    "task": "Predict age-related conditions from anonymized clinical measurements.",
+    "techniques": [
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/icr-identify-age-related-conditions/solutions/team-10375406.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/icr-identify-age-related-conditions/solutions/team-10598997.md"
+      },
+      {
+        "name": "Imputation",
+        "path": "competitions/icr-identify-age-related-conditions/solutions/team-10388509.md"
+      }
+    ]
+  },
+  "image-matching-challenge-2022": {
+    "domain": "CV",
+    "task": "Register images of a scene taken from different viewpoints.",
+    "techniques": [
+      {
+        "name": "Ensembling",
+        "path": "competitions/image-matching-challenge-2022/solutions/team-8461968.md"
+      },
+      {
+        "name": "SuperGlue",
+        "path": "competitions/image-matching-challenge-2022/solutions/team-8499443.md"
+      },
+      {
+        "name": "RANSAC",
+        "path": "competitions/image-matching-challenge-2022/solutions/team-8499443.md"
+      }
+    ]
+  },
+  "image-matching-challenge-2023": {
+    "domain": "CV",
+    "task": "Reconstruct 3D scenes from collections of 2D images.",
+    "techniques": [
+      {
+        "name": "Structure from motion",
+        "path": "competitions/image-matching-challenge-2023/solutions/team-10333689.md"
+      },
+      {
+        "name": "RANSAC",
+        "path": "competitions/image-matching-challenge-2023/solutions/team-10448943.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/image-matching-challenge-2023/solutions/team-10217629.md"
+      }
+    ]
+  },
+  "image-matching-challenge-2024": {
+    "domain": "CV",
+    "task": "Reconstruct 3D scenes from 2D images across six domains.",
+    "techniques": [
+      {
+        "name": "Structure from motion",
+        "path": "competitions/image-matching-challenge-2024/solutions/team-11868343.md"
+      },
+      {
+        "name": "RANSAC",
+        "path": "competitions/image-matching-challenge-2024/solutions/team-11832029.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/image-matching-challenge-2024/solutions/team-11838703.md"
+      }
+    ]
+  },
+  "image-matching-challenge-2025": {
+    "domain": "CV",
+    "task": "Register images and reconstruct 3D scenes from unorganized photo collections.",
+    "techniques": [
+      {
+        "name": "Adaptive image pair retrieval",
+        "path": "competitions/image-matching-challenge-2025/solutions/team-13592624.md"
+      },
+      {
+        "name": "Tiled-image matching",
+        "path": "competitions/image-matching-challenge-2025/solutions/team-13593062.md"
+      },
+      {
+        "name": "DINOv2 retrieval embeddings",
+        "path": "competitions/image-matching-challenge-2025/solutions/team-13599670.md"
+      }
+    ]
+  },
+  "isic-2024-challenge": {
+    "domain": "CV",
+    "task": "Identify malignant skin lesions using crops from 3D total body photography.",
+    "techniques": [
+      {
+        "name": "Image-and-tabular fusion",
+        "path": "competitions/isic-2024-challenge/solutions/team-12327282.md"
+      },
+      {
+        "name": "Gradient-boosted trees",
+        "path": "competitions/isic-2024-challenge/solutions/team-12328958.md"
+      },
+      {
+        "name": "ConvNeXt image classifiers",
+        "path": "competitions/isic-2024-challenge/solutions/team-12327282.md"
+      }
+    ]
+  },
+  "jane-street-real-time-market-data-forecasting": {
+    "domain": "Time Series",
+    "task": "Predict market-response values from real-world financial data.",
+    "techniques": [
+      {
+        "name": "Time-series cross-validation",
+        "path": "competitions/jane-street-real-time-market-data-forecasting/solutions/team-12756397.md"
+      },
+      {
+        "name": "GRU sequence modeling",
+        "path": "competitions/jane-street-real-time-market-data-forecasting/solutions/team-12756397.md"
+      },
+      {
+        "name": "Model ensembles",
+        "path": "competitions/jane-street-real-time-market-data-forecasting/solutions/team-12756397.md"
+      }
+    ]
+  },
+  "jigsaw-agile-community-rules": {
+    "domain": "NLP",
+    "task": "Predict whether comments violate community-specific moderation rules.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/jigsaw-agile-community-rules/solutions/team-14338480.md"
+      },
+      {
+        "name": "Test-time training",
+        "path": "competitions/jigsaw-agile-community-rules/solutions/team-14338480.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/jigsaw-agile-community-rules/solutions/team-14140027.md"
+      }
+    ]
+  },
+  "jigsaw-toxic-severity-rating": {
+    "domain": "NLP",
+    "task": "Rank pairs of comments by their relative toxicity.",
+    "techniques": [
+      {
+        "name": "BERT-family models",
+        "path": "competitions/jigsaw-toxic-severity-rating/solutions/team-7689548.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/jigsaw-toxic-severity-rating/solutions/team-7689548.md"
+      },
+      {
+        "name": "Weighted averaging",
+        "path": "competitions/jigsaw-toxic-severity-rating/solutions/team-7689548.md"
+      }
+    ]
+  },
+  "jpx-tokyo-stock-exchange-prediction": {
+    "domain": "Time Series",
+    "task": "Rank Tokyo Stock Exchange stocks by expected future performance.",
+    "techniques": [
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/jpx-tokyo-stock-exchange-prediction/solutions/team-8428110.md"
+      },
+      {
+        "name": "Walk-forward validation",
+        "path": "competitions/jpx-tokyo-stock-exchange-prediction/solutions/team-8428110.md"
+      },
+      {
+        "name": "Hyperparameter search",
+        "path": "competitions/jpx-tokyo-stock-exchange-prediction/solutions/team-8609732.md"
+      }
+    ]
+  },
+  "kaggle-llm-science-exam": {
+    "domain": "Reasoning",
+    "task": "Answer difficult multiple-choice science questions.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/kaggle-llm-science-exam/solutions/team-10678290.md"
+      },
+      {
+        "name": "TF-IDF",
+        "path": "competitions/kaggle-llm-science-exam/solutions/team-10791535.md"
+      },
+      {
+        "name": "Retrieval augmentation",
+        "path": "competitions/kaggle-llm-science-exam/solutions/team-10793499.md"
+      }
+    ]
+  },
+  "kaggriculture": {
+    "domain": "Simulation",
+    "task": "Build a farming-game agent that maximizes income against competing agents.",
+    "techniques": [
+      {
+        "name": "Replay-based behavior cloning",
+        "path": "competitions/kaggriculture/solutions/team-16623716.md"
+      },
+      {
+        "name": "Self-play reinforcement learning",
+        "path": "competitions/kaggriculture/solutions/team-16623716.md"
+      },
+      {
+        "name": "Transformer policy",
+        "path": "competitions/kaggriculture/solutions/team-16621497.md"
+      }
+    ]
+  },
+  "konwinski-prize": {
+    "domain": "Reasoning",
+    "task": "Resolve previously unseen GitHub issues with an autonomous agent.",
+    "techniques": [
+      {
+        "name": "Code context retrieval",
+        "path": "competitions/konwinski-prize/solutions/team-13380111.md"
+      },
+      {
+        "name": "LoRA fine-tuning",
+        "path": "competitions/konwinski-prize/solutions/team-13160886.md"
+      }
+    ]
+  },
+  "kore-2022": {
+    "domain": "Simulation",
+    "task": "Control fleets to collect more resources than competing agents.",
+    "techniques": [
+      {
+        "name": "Heuristic policies",
+        "path": "competitions/kore-2022/solutions/team-8478342.md"
+      },
+      {
+        "name": "Fleet trajectory planning",
+        "path": "competitions/kore-2022/solutions/team-8478784.md"
+      }
+    ]
+  },
+  "leap-atmospheric-physics-ai-climsim": {
+    "domain": "Scientific ML",
+    "task": "Predict high-resolution atmospheric processes for a climate model.",
+    "techniques": [
+      {
+        "name": "Transformers",
+        "path": "competitions/leap-atmospheric-physics-ai-climsim/solutions/team-11976787.md"
+      },
+      {
+        "name": "Recurrent networks",
+        "path": "competitions/leap-atmospheric-physics-ai-climsim/solutions/team-11976787.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/leap-atmospheric-physics-ai-climsim/solutions/team-11976787.md"
+      }
+    ]
+  },
+  "learning-agency-lab-automated-essay-scoring-2": {
+    "domain": "NLP",
+    "task": "Predict scores for student essays.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/learning-agency-lab-automated-essay-scoring-2/solutions/team-11913543.md"
+      },
+      {
+        "name": "Multi-stage training",
+        "path": "competitions/learning-agency-lab-automated-essay-scoring-2/solutions/team-11919367.md"
+      },
+      {
+        "name": "Out-of-fold stacking",
+        "path": "competitions/learning-agency-lab-automated-essay-scoring-2/solutions/team-11919367.md"
+      }
+    ]
+  },
+  "learning-equality-curriculum-recommendations": {
+    "domain": "RecSys",
+    "task": "Recommend educational materials for K–12 curriculum topics.",
+    "techniques": [
+      {
+        "name": "Embedding similarity",
+        "path": "competitions/learning-equality-curriculum-recommendations/solutions/team-9736842.md"
+      },
+      {
+        "name": "Hard negative mining",
+        "path": "competitions/learning-equality-curriculum-recommendations/solutions/team-9635031.md"
+      },
+      {
+        "name": "RoBERTa",
+        "path": "competitions/learning-equality-curriculum-recommendations/solutions/team-9623965.md"
+      }
+    ]
+  },
+  "leash-BELKA": {
+    "domain": "Scientific ML",
+    "task": "Predict small-molecule binding to target proteins from molecular structure.",
+    "techniques": [
+      {
+        "name": "Molecular fingerprints",
+        "path": "competitions/leash-BELKA/solutions/team-11943751.md"
+      },
+      {
+        "name": "Graph neural networks",
+        "path": "competitions/leash-BELKA/solutions/team-11903052.md"
+      },
+      {
+        "name": "Transformers",
+        "path": "competitions/leash-BELKA/solutions/team-11894831.md"
+      }
+    ]
+  },
+  "linking-writing-processes-to-writing-quality": {
+    "domain": "Tabular",
+    "task": "Predict essay quality from logs of the writing process.",
+    "techniques": [
+      {
+        "name": "Keystroke feature engineering",
+        "path": "competitions/linking-writing-processes-to-writing-quality/solutions/team-11007200.md"
+      },
+      {
+        "name": "Essay text reconstruction",
+        "path": "competitions/linking-writing-processes-to-writing-quality/solutions/team-11019259.md"
+      },
+      {
+        "name": "Gradient-boosted trees",
+        "path": "competitions/linking-writing-processes-to-writing-quality/solutions/team-11059126.md"
+      }
+    ]
+  },
+  "llm-20-questions": {
+    "domain": "Reasoning",
+    "task": "Build agents that ask or answer questions to infer a secret word.",
+    "techniques": [
+      {
+        "name": "Candidate-word ranking",
+        "path": "competitions/llm-20-questions/solutions/team-12129359.md"
+      },
+      {
+        "name": "Rule-based answer routing",
+        "path": "competitions/llm-20-questions/solutions/team-12151642.md"
+      },
+      {
+        "name": "Probabilistic question scoring",
+        "path": "competitions/llm-20-questions/solutions/team-12151642.md"
+      }
+    ]
+  },
+  "llm-detect-ai-generated-text": {
+    "domain": "NLP",
+    "task": "Distinguish AI-generated essays from human-written essays.",
+    "techniques": [
+      {
+        "name": "TF-IDF",
+        "path": "competitions/llm-detect-ai-generated-text/solutions/team-11167647.md"
+      },
+      {
+        "name": "DeBERTa",
+        "path": "competitions/llm-detect-ai-generated-text/solutions/team-11192839.md"
+      },
+      {
+        "name": "Custom tokenization",
+        "path": "competitions/llm-detect-ai-generated-text/solutions/team-11164561.md"
+      }
+    ]
+  },
+  "llm-prompt-recovery": {
+    "domain": "NLP",
+    "task": "Infer the instruction used to transform an original text.",
+    "techniques": [
+      {
+        "name": "Mean-prompt baseline",
+        "path": "competitions/llm-prompt-recovery/solutions/team-11705758.md"
+      },
+      {
+        "name": "LoRA fine-tuning",
+        "path": "competitions/llm-prompt-recovery/solutions/team-11705758.md"
+      },
+      {
+        "name": "Embedding-guided optimization",
+        "path": "competitions/llm-prompt-recovery/solutions/team-11692614.md"
+      }
+    ]
+  },
+  "llms-you-cant-please-them-all": {
+    "domain": "NLP",
+    "task": "Generate text that produces disagreement among LLM judges.",
+    "techniques": [
+      {
+        "name": "Prompt engineering",
+        "path": "competitions/llms-you-cant-please-them-all/solutions/team-13048201.md"
+      },
+      {
+        "name": "Local judge evaluation",
+        "path": "competitions/llms-you-cant-please-them-all/solutions/team-13050113.md"
+      }
+    ]
+  },
+  "lmsys-chatbot-arena": {
+    "domain": "NLP",
+    "task": "Predict human preferences between paired chatbot responses.",
+    "techniques": [
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/lmsys-chatbot-arena/solutions/team-12394992.md"
+      },
+      {
+        "name": "LLM preference modeling",
+        "path": "competitions/lmsys-chatbot-arena/solutions/team-12058153.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/lmsys-chatbot-arena/solutions/team-12061358.md"
+      }
+    ]
+  },
+  "lux-ai-season-2": {
+    "domain": "Simulation",
+    "task": "Build an agent that gathers resources and terraforms Mars in a competitive simulation.",
+    "techniques": [
+      {
+        "name": "Forward simulation",
+        "path": "competitions/lux-ai-season-2/solutions/team-9792136.md"
+      },
+      {
+        "name": "Self-play reinforcement learning",
+        "path": "competitions/lux-ai-season-2/solutions/team-9806692.md"
+      },
+      {
+        "name": "Heuristic role assignment",
+        "path": "competitions/lux-ai-season-2/solutions/team-9792136.md"
+      }
+    ]
+  },
+  "lux-ai-season-3": {
+    "domain": "Simulation",
+    "task": "Build agents that compete for resources in a partially observed space environment.",
+    "techniques": [
+      {
+        "name": "Reinforcement learning",
+        "path": "competitions/lux-ai-season-3/solutions/team-13084568.md"
+      },
+      {
+        "name": "Self-play",
+        "path": "competitions/lux-ai-season-3/solutions/team-13084568.md"
+      },
+      {
+        "name": "Transformers",
+        "path": "competitions/lux-ai-season-3/solutions/team-13084568.md"
+      }
+    ]
+  },
+  "MABe-mouse-behavior-detection": {
+    "domain": "Time Series",
+    "task": "Detect mouse behaviors from tracked body poses over time.",
+    "techniques": [
+      {
+        "name": "LightGBM",
+        "path": "competitions/MABe-mouse-behavior-detection/solutions/team-14530761.md"
+      },
+      {
+        "name": "Rolling-window features",
+        "path": "competitions/MABe-mouse-behavior-detection/solutions/team-14406331.md"
+      },
+      {
+        "name": "Temporal convolution",
+        "path": "competitions/MABe-mouse-behavior-detection/solutions/team-14530761.md"
+      }
+    ]
+  },
+  "make-data-count-finding-data-references": {
+    "domain": "NLP",
+    "task": "Locate dataset references in scientific papers and classify the type of data use.",
+    "techniques": [
+      {
+        "name": "Foundation-model fine-tuning",
+        "path": "competitions/make-data-count-finding-data-references/solutions/team-13963287.md"
+      },
+      {
+        "name": "Synthetic training data",
+        "path": "competitions/make-data-count-finding-data-references/solutions/team-13963287.md"
+      },
+      {
+        "name": "Heuristic policies",
+        "path": "competitions/make-data-count-finding-data-references/solutions/team-13999693.md"
+      }
+    ]
+  },
+  "map-charting-student-math-misunderstandings": {
+    "domain": "NLP",
+    "task": "Identify the misconceptions reflected in students’ written math answers.",
+    "techniques": [
+      {
+        "name": "LoRA",
+        "path": "competitions/map-charting-student-math-misunderstandings/solutions/team-14092471.md"
+      },
+      {
+        "name": "Knowledge distillation",
+        "path": "competitions/map-charting-student-math-misunderstandings/solutions/team-14089400.md"
+      },
+      {
+        "name": "Synthetic training data",
+        "path": "competitions/map-charting-student-math-misunderstandings/solutions/team-14089400.md"
+      }
+    ]
+  },
+  "march-machine-learning-mania-2023": {
+    "domain": "Tabular",
+    "task": "Forecast outcomes in the 2023 NCAA basketball tournaments.",
+    "techniques": [
+      {
+        "name": "Elo ratings",
+        "path": "competitions/march-machine-learning-mania-2023/solutions/team-10057285.md"
+      },
+      {
+        "name": "XGBoost",
+        "path": "competitions/march-machine-learning-mania-2023/solutions/team-9963107.md"
+      }
+    ]
+  },
+  "march-machine-learning-mania-2024": {
+    "domain": "Tabular",
+    "task": "Forecast outcomes in the 2024 NCAA basketball tournaments.",
+    "techniques": [
+      {
+        "name": "Elo ratings",
+        "path": "competitions/march-machine-learning-mania-2024/solutions/team-11708190.md"
+      },
+      {
+        "name": "Strength-of-schedule ratings",
+        "path": "competitions/march-machine-learning-mania-2024/solutions/team-11773892.md"
+      },
+      {
+        "name": "Rolling-window features",
+        "path": "competitions/march-machine-learning-mania-2024/solutions/team-11798318.md"
+      }
+    ]
+  },
+  "march-machine-learning-mania-2025": {
+    "domain": "Tabular",
+    "task": "Predict game outcomes in the NCAA basketball tournaments.",
+    "techniques": [
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/march-machine-learning-mania-2025/solutions/team-13475273.md"
+      },
+      {
+        "name": "Team-strength ratings",
+        "path": "competitions/march-machine-learning-mania-2025/solutions/team-13486581.md"
+      },
+      {
+        "name": "Feature engineering",
+        "path": "competitions/march-machine-learning-mania-2025/solutions/team-13475273.md"
+      }
+    ]
+  },
+  "march-machine-learning-mania-2026": {
+    "domain": "Tabular",
+    "task": "Forecast outcomes in the 2026 NCAA basketball tournaments.",
+    "techniques": [
+      {
+        "name": "Elo ratings",
+        "path": "competitions/march-machine-learning-mania-2026/solutions/team-15426749.md"
+      },
+      {
+        "name": "XGBoost",
+        "path": "competitions/march-machine-learning-mania-2026/solutions/team-15372984.md"
+      },
+      {
+        "name": "Isotonic calibration",
+        "path": "competitions/march-machine-learning-mania-2026/solutions/team-15298855.md"
+      }
+    ]
+  },
+  "mayo-clinic-strip-ai": {
+    "domain": "CV",
+    "task": "Classify the cause of stroke from blood-clot pathology slides.",
+    "techniques": [
+      {
+        "name": "3D convolutions",
+        "path": "competitions/mayo-clinic-strip-ai/solutions/team-8920591.md"
+      },
+      {
+        "name": "ImageNet pretraining",
+        "path": "competitions/mayo-clinic-strip-ai/solutions/team-8948943.md"
+      },
+      {
+        "name": "Pooling tile embeddings",
+        "path": "competitions/mayo-clinic-strip-ai/solutions/team-9068167.md"
+      }
+    ]
+  },
+  "mens-march-mania-2022": {
+    "domain": "Tabular",
+    "task": "Predict win probabilities for matchups in the men's college basketball tournament.",
+    "techniques": [
+      {
+        "name": "Graph neural networks",
+        "path": "competitions/mens-march-mania-2022/solutions/team-8252119.md"
+      },
+      {
+        "name": "Team strength ratings",
+        "path": "competitions/mens-march-mania-2022/solutions/team-8217244.md"
+      }
+    ]
+  },
+  "mitsui-commodity-prediction-challenge": {
+    "domain": "Time Series",
+    "task": "Predict commodity price movements from multivariate market series.",
+    "techniques": [
+      {
+        "name": "Temporal features",
+        "path": "competitions/mitsui-commodity-prediction-challenge/solutions/team-14354975.md"
+      },
+      {
+        "name": "Recurrent networks",
+        "path": "competitions/mitsui-commodity-prediction-challenge/solutions/team-14354975.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/mitsui-commodity-prediction-challenge/solutions/team-14253459.md"
+      }
+    ]
+  },
+  "nbme-score-clinical-patient-notes": {
+    "domain": "NLP",
+    "task": "Identify text spans that express predefined clinical findings in patient notes.",
+    "techniques": [
+      {
+        "name": "DeBERTa span extraction",
+        "path": "competitions/nbme-score-clinical-patient-notes/solutions/team-8090384.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/nbme-score-clinical-patient-notes/solutions/team-8092076.md"
+      },
+      {
+        "name": "Adversarial training",
+        "path": "competitions/nbme-score-clinical-patient-notes/solutions/team-8090384.md"
+      }
+    ]
+  },
+  "neurips-open-polymer-prediction-2025": {
+    "domain": "Scientific ML",
+    "task": "Predict polymer properties from molecular representations.",
+    "techniques": [
+      {
+        "name": "Molecular fingerprints",
+        "path": "competitions/neurips-open-polymer-prediction-2025/solutions/team-13981384.md"
+      },
+      {
+        "name": "Graph neural networks",
+        "path": "competitions/neurips-open-polymer-prediction-2025/solutions/team-13995338.md"
+      },
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/neurips-open-polymer-prediction-2025/solutions/team-13982663.md"
+      }
+    ]
+  },
+  "neurogolf-2026": {
+    "domain": "Reasoning",
+    "task": "Build compact neural networks that perform ARC-AGI grid transformations.",
+    "techniques": [
+      {
+        "name": "Parallel graph optimization",
+        "path": "competitions/neurogolf-2026/solutions/team-15790115.md"
+      },
+      {
+        "name": "ONNX operator rewriting",
+        "path": "competitions/neurogolf-2026/solutions/team-15689623.md"
+      }
+    ]
+  },
+  "nfl-big-data-bowl-2026-prediction": {
+    "domain": "Time Series",
+    "task": "Predict American football player trajectories while a pass is in the air.",
+    "techniques": [
+      {
+        "name": "Transformers",
+        "path": "competitions/nfl-big-data-bowl-2026-prediction/solutions/team-14437191.md"
+      },
+      {
+        "name": "Graph neural networks",
+        "path": "competitions/nfl-big-data-bowl-2026-prediction/solutions/team-14540878.md"
+      },
+      {
+        "name": "Data augmentation",
+        "path": "competitions/nfl-big-data-bowl-2026-prediction/solutions/team-14516482.md"
+      }
+    ]
+  },
+  "nfl-player-contact-detection": {
+    "domain": "Multimodal",
+    "task": "Detect player contacts from tracking data and video.",
+    "techniques": [
+      {
+        "name": "3D convolutions",
+        "path": "competitions/nfl-player-contact-detection/solutions/team-9582259.md"
+      },
+      {
+        "name": "LightGBM",
+        "path": "competitions/nfl-player-contact-detection/solutions/team-9582259.md"
+      },
+      {
+        "name": "Transformer encoder",
+        "path": "competitions/nfl-player-contact-detection/solutions/team-9679275.md"
+      }
+    ]
+  },
+  "novozymes-enzyme-stability-prediction": {
+    "domain": "Scientific ML",
+    "task": "Predict how amino-acid mutations affect enzyme thermostability.",
+    "techniques": [
+      {
+        "name": "Structure prediction",
+        "path": "competitions/novozymes-enzyme-stability-prediction/solutions/team-9204166.md"
+      },
+      {
+        "name": "XGBoost",
+        "path": "competitions/novozymes-enzyme-stability-prediction/solutions/team-9183783.md"
+      },
+      {
+        "name": "Graph neural networks",
+        "path": "competitions/novozymes-enzyme-stability-prediction/solutions/team-9395127.md"
+      }
+    ]
+  },
+  "nvidia-nemotron-model-reasoning-challenge": {
+    "domain": "Reasoning",
+    "task": "Improve Nemotron performance on a reasoning benchmark.",
+    "techniques": [
+      {
+        "name": "Supervised fine-tuning",
+        "path": "competitions/nvidia-nemotron-model-reasoning-challenge/solutions/team-15505157.md"
+      },
+      {
+        "name": "LoRA fine-tuning",
+        "path": "competitions/nvidia-nemotron-model-reasoning-challenge/solutions/team-15592025.md"
+      },
+      {
+        "name": "Synthetic data",
+        "path": "competitions/nvidia-nemotron-model-reasoning-challenge/solutions/team-15419091.md"
+      }
+    ]
+  },
+  "open-problems-multimodal": {
+    "domain": "Scientific ML",
+    "task": "Predict how molecular measurements co-vary across single cells.",
+    "techniques": [
+      {
+        "name": "Low-rank projections",
+        "path": "competitions/open-problems-multimodal/solutions/team-9026173.md"
+      },
+      {
+        "name": "Gradient boosting",
+        "path": "competitions/open-problems-multimodal/solutions/team-9026173.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/open-problems-multimodal/solutions/team-9031507.md"
+      }
+    ]
+  },
+  "open-problems-single-cell-perturbations": {
+    "domain": "Scientific ML",
+    "task": "Predict gene-expression changes in cell types after small-molecule perturbations.",
+    "techniques": [
+      {
+        "name": "Low-rank projections",
+        "path": "competitions/open-problems-single-cell-perturbations/solutions/team-11101608.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/open-problems-single-cell-perturbations/solutions/team-10925136.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/open-problems-single-cell-perturbations/solutions/team-10925136.md"
+      }
+    ]
+  },
+  "optiver-realized-volatility-prediction": {
+    "domain": "Time Series",
+    "task": "Predict realized volatility from market microstructure data.",
+    "techniques": [
+      {
+        "name": "Nearest-neighbor feature aggregation",
+        "path": "competitions/optiver-realized-volatility-prediction/solutions/team-7302294.md"
+      },
+      {
+        "name": "Window-based meta-features",
+        "path": "competitions/optiver-realized-volatility-prediction/solutions/team-7302294.md"
+      },
+      {
+        "name": "Gradient-boosted trees",
+        "path": "competitions/optiver-realized-volatility-prediction/solutions/team-7025868.md"
+      }
+    ]
+  },
+  "optiver-trading-at-the-close": {
+    "domain": "Time Series",
+    "task": "Predict price movements in US stocks around the closing auction.",
+    "techniques": [
+      {
+        "name": "Rolling-window features",
+        "path": "competitions/optiver-trading-at-the-close/solutions/team-10956074.md"
+      },
+      {
+        "name": "CatBoost",
+        "path": "competitions/optiver-trading-at-the-close/solutions/team-10956074.md"
+      },
+      {
+        "name": "GRU",
+        "path": "competitions/optiver-trading-at-the-close/solutions/team-10956074.md"
+      }
+    ]
+  },
+  "orbit-wars": {
+    "domain": "Simulation",
+    "task": "Build an agent that conquers planets in a multiplayer strategy game.",
+    "techniques": [
+      {
+        "name": "Imitation learning",
+        "path": "competitions/orbit-wars/solutions/team-15637898.md"
+      },
+      {
+        "name": "League self-play",
+        "path": "competitions/orbit-wars/solutions/team-15637898.md"
+      },
+      {
+        "name": "Proximal policy optimization",
+        "path": "competitions/orbit-wars/solutions/team-15653847.md"
+      }
+    ]
+  },
+  "otto-recommender-system": {
+    "domain": "RecSys",
+    "task": "Recommend likely clicks, cart additions, and purchases from e-commerce sessions.",
+    "techniques": [
+      {
+        "name": "Co-visitation",
+        "path": "competitions/otto-recommender-system/solutions/team-9389846.md"
+      },
+      {
+        "name": "Candidate generation",
+        "path": "competitions/otto-recommender-system/solutions/team-9389846.md"
+      },
+      {
+        "name": "Reranking",
+        "path": "competitions/otto-recommender-system/solutions/team-9389846.md"
+      }
+    ]
+  },
+  "petfinder-pawpularity-score": {
+    "domain": "CV",
+    "task": "Predict the popularity of shelter pet photographs.",
+    "techniques": [
+      {
+        "name": "Image-and-tabular modeling",
+        "path": "competitions/petfinder-pawpularity-score/solutions/team-7458119.md"
+      },
+      {
+        "name": "Image augmentation",
+        "path": "competitions/petfinder-pawpularity-score/solutions/team-7457505.md"
+      },
+      {
+        "name": "Model ensembles",
+        "path": "competitions/petfinder-pawpularity-score/solutions/team-7461402.md"
+      }
+    ]
+  },
+  "physionet-ecg-image-digitization": {
+    "domain": "CV",
+    "task": "Recover ECG time series from images of paper printouts.",
+    "techniques": [
+      {
+        "name": "U-Net",
+        "path": "competitions/physionet-ecg-image-digitization/solutions/team-14573481.md"
+      },
+      {
+        "name": "Synthetic training data",
+        "path": "competitions/physionet-ecg-image-digitization/solutions/team-14573549.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/physionet-ecg-image-digitization/solutions/team-14576047.md"
+      }
+    ]
+  },
+  "pii-detection-removal-from-educational-data": {
+    "domain": "NLP",
+    "task": "Identify spans of personally identifiable information in student essays.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/pii-detection-removal-from-educational-data/solutions/team-11524960.md"
+      },
+      {
+        "name": "Sequence labeling",
+        "path": "competitions/pii-detection-removal-from-educational-data/solutions/team-11524960.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/pii-detection-removal-from-educational-data/solutions/team-11524960.md"
+      }
+    ]
+  },
+  "pokemon-tcg-ai-battle": {
+    "domain": "Simulation",
+    "task": "Train an agent to compete in the Pokémon Trading Card Game.",
+    "techniques": [
+      {
+        "name": "Self-play",
+        "path": "competitions/pokemon-tcg-ai-battle/solutions/team-16452116.md"
+      },
+      {
+        "name": "Reinforcement learning",
+        "path": "competitions/pokemon-tcg-ai-battle/solutions/team-16452116.md"
+      },
+      {
+        "name": "Contrastive learning",
+        "path": "competitions/pokemon-tcg-ai-battle/solutions/team-16452116.md"
+      }
+    ]
+  },
+  "predict-ai-model-runtime": {
+    "domain": "Tabular",
+    "task": "Predict the runtime of AI models.",
+    "techniques": [
+      {
+        "name": "Graph neural networks",
+        "path": "competitions/predict-ai-model-runtime/solutions/team-10848513.md"
+      },
+      {
+        "name": "LightGBM",
+        "path": "competitions/predict-ai-model-runtime/solutions/team-10847173.md"
+      },
+      {
+        "name": "Pairwise ranking",
+        "path": "competitions/predict-ai-model-runtime/solutions/team-10851421.md"
+      }
+    ]
+  },
+  "predict-energy-behavior-of-prosumers": {
+    "domain": "Time Series",
+    "task": "Forecast energy consumption and production by prosumers.",
+    "techniques": [
+      {
+        "name": "LightGBM",
+        "path": "competitions/predict-energy-behavior-of-prosumers/solutions/team-11272322.md"
+      },
+      {
+        "name": "Optuna tuning",
+        "path": "competitions/predict-energy-behavior-of-prosumers/solutions/team-11218725.md"
+      },
+      {
+        "name": "GRU",
+        "path": "competitions/predict-energy-behavior-of-prosumers/solutions/team-11370140.md"
+      }
+    ]
+  },
+  "predict-student-performance-from-game-play": {
+    "domain": "Tabular",
+    "task": "Predict students' answers from educational game interaction logs.",
+    "techniques": [
+      {
+        "name": "Gradient-boosted trees",
+        "path": "competitions/predict-student-performance-from-game-play/solutions/team-10112523.md"
+      },
+      {
+        "name": "Model stacking",
+        "path": "competitions/predict-student-performance-from-game-play/solutions/team-10112523.md"
+      },
+      {
+        "name": "Decision threshold tuning",
+        "path": "competitions/predict-student-performance-from-game-play/solutions/team-10112523.md"
+      }
+    ]
+  },
+  "recodai-luc-scientific-image-forgery-detection": {
+    "domain": "CV",
+    "task": "Detect and segment copy-move manipulations in biomedical research images.",
+    "techniques": [
+      {
+        "name": "Vision Transformer",
+        "path": "competitions/recodai-luc-scientific-image-forgery-detection/solutions/team-14588977.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/recodai-luc-scientific-image-forgery-detection/solutions/team-14588184.md"
+      },
+      {
+        "name": "Object detection",
+        "path": "competitions/recodai-luc-scientific-image-forgery-detection/solutions/team-14588184.md"
+      }
+    ]
+  },
+  "rogii-wellbore-geology-prediction": {
+    "domain": "Scientific ML",
+    "task": "Predict the vertical path of a well from drilling and geological measurements.",
+    "techniques": [
+      {
+        "name": "Particle filtering",
+        "path": "competitions/rogii-wellbore-geology-prediction/solutions/team-15867661.md"
+      },
+      {
+        "name": "Synthetic training data",
+        "path": "competitions/rogii-wellbore-geology-prediction/solutions/team-15864151.md"
+      },
+      {
+        "name": "U-Net",
+        "path": "competitions/rogii-wellbore-geology-prediction/solutions/team-15864151.md"
+      }
+    ]
+  },
+  "rsna-2022-cervical-spine-fracture-detection": {
+    "domain": "CV",
+    "task": "Detect cervical spine fractures from medical scans.",
+    "techniques": [
+      {
+        "name": "Vertebra segmentation",
+        "path": "competitions/rsna-2022-cervical-spine-fracture-detection/solutions/team-8956191.md"
+      },
+      {
+        "name": "2.5D recurrent classification",
+        "path": "competitions/rsna-2022-cervical-spine-fracture-detection/solutions/team-8954745.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/rsna-2022-cervical-spine-fracture-detection/solutions/team-8956191.md"
+      }
+    ]
+  },
+  "rsna-2023-abdominal-trauma-detection": {
+    "domain": "CV",
+    "task": "Detect and classify abdominal injuries from medical imaging.",
+    "techniques": [
+      {
+        "name": "Organ segmentation",
+        "path": "competitions/rsna-2023-abdominal-trauma-detection/solutions/team-10739297.md"
+      },
+      {
+        "name": "Organ crop classification",
+        "path": "competitions/rsna-2023-abdominal-trauma-detection/solutions/team-10732282.md"
+      },
+      {
+        "name": "2.5D recurrent modeling",
+        "path": "competitions/rsna-2023-abdominal-trauma-detection/solutions/team-10728023.md"
+      }
+    ]
+  },
+  "rsna-2024-lumbar-spine-degenerative-classification": {
+    "domain": "CV",
+    "task": "Classify degenerative conditions of the lumbar spine.",
+    "techniques": [
+      {
+        "name": "Anatomical keypoint detection",
+        "path": "competitions/rsna-2024-lumbar-spine-degenerative-classification/solutions/team-12133123.md"
+      },
+      {
+        "name": "2.5D recurrent modeling",
+        "path": "competitions/rsna-2024-lumbar-spine-degenerative-classification/solutions/team-12124266.md"
+      },
+      {
+        "name": "Level-wise sequence modeling",
+        "path": "competitions/rsna-2024-lumbar-spine-degenerative-classification/solutions/team-12124266.md"
+      }
+    ]
+  },
+  "rsna-breast-cancer-detection": {
+    "domain": "CV",
+    "task": "Detect breast cancer in screening mammograms.",
+    "techniques": [
+      {
+        "name": "Detector-based cropping",
+        "path": "competitions/rsna-breast-cancer-detection/solutions/team-9534088.md"
+      },
+      {
+        "name": "Single-view image classification",
+        "path": "competitions/rsna-breast-cancer-detection/solutions/team-9534214.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/rsna-breast-cancer-detection/solutions/team-9534590.md"
+      }
+    ]
+  },
+  "rsna-intracranial-aneurysm-detection": {
+    "domain": "CV",
+    "task": "Detect and localize intracranial aneurysms across imaging modalities.",
+    "techniques": [
+      {
+        "name": "Vessel segmentation and cropping",
+        "path": "competitions/rsna-intracranial-aneurysm-detection/solutions/team-14166156.md"
+      },
+      {
+        "name": "3D ROI classification",
+        "path": "competitions/rsna-intracranial-aneurysm-detection/solutions/team-14167953.md"
+      },
+      {
+        "name": "Heatmap-based localization",
+        "path": "competitions/rsna-intracranial-aneurysm-detection/solutions/team-14383335.md"
+      }
+    ]
+  },
+  "rsna-knee-abnormality-detection": {
+    "domain": "CV",
+    "task": "Detect knee abnormalities from multimodal medical imaging.",
+    "techniques": [
+      {
+        "name": "Multi-view imaging",
+        "path": "competitions/rsna-knee-abnormality-detection/solutions/team-16668884.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/rsna-knee-abnormality-detection/solutions/team-16669547.md"
+      },
+      {
+        "name": "Knowledge distillation",
+        "path": "competitions/rsna-knee-abnormality-detection/solutions/team-16670731.md"
+      }
+    ]
+  },
+  "santa-2021": {
+    "domain": "Optimization",
+    "task": "Construct short schedules that cover all required permutations of holiday programs.",
+    "techniques": [
+      {
+        "name": "Asymmetric traveling salesman formulation",
+        "path": "competitions/santa-2021/solutions/team-7738256.md"
+      },
+      {
+        "name": "Combinatorial lower bounds",
+        "path": "competitions/santa-2021/solutions/team-7736677.md"
+      }
+    ]
+  },
+  "santa-2022": {
+    "domain": "Optimization",
+    "task": "Optimize a printing configuration to reproduce a target image.",
+    "techniques": [
+      {
+        "name": "Traveling-salesperson formulation",
+        "path": "competitions/santa-2022/solutions/team-9560079.md"
+      },
+      {
+        "name": "Beam search",
+        "path": "competitions/santa-2022/solutions/team-9555423.md"
+      },
+      {
+        "name": "Simulated annealing",
+        "path": "competitions/santa-2022/solutions/team-9549191.md"
+      }
+    ]
+  },
+  "santa-2023": {
+    "domain": "Optimization",
+    "task": "Solve permutation puzzles with as few moves as possible.",
+    "techniques": [
+      {
+        "name": "Beam search",
+        "path": "competitions/santa-2023/solutions/team-11412304.md"
+      },
+      {
+        "name": "Move precomputation",
+        "path": "competitions/santa-2023/solutions/team-11412304.md"
+      },
+      {
+        "name": "Parity resolution",
+        "path": "competitions/santa-2023/solutions/team-11412371.md"
+      }
+    ]
+  },
+  "santa-2024": {
+    "domain": "Optimization",
+    "task": "Reorder scrambled holiday phrases to reduce language-model perplexity.",
+    "techniques": [
+      {
+        "name": "Simulated annealing",
+        "path": "competitions/santa-2024/solutions/team-13000322.md"
+      },
+      {
+        "name": "Local search",
+        "path": "competitions/santa-2024/solutions/team-12988129.md"
+      },
+      {
+        "name": "Beam search",
+        "path": "competitions/santa-2024/solutions/team-12987768.md"
+      }
+    ]
+  },
+  "santa-2025": {
+    "domain": "Optimization",
+    "task": "Pack Christmas tree shapes into the smallest possible boxes.",
+    "techniques": [
+      {
+        "name": "Tiling patterns",
+        "path": "competitions/santa-2025/solutions/team-14770089.md"
+      },
+      {
+        "name": "Simulated annealing",
+        "path": "competitions/santa-2025/solutions/team-14770604.md"
+      },
+      {
+        "name": "Differential evolution",
+        "path": "competitions/santa-2025/solutions/team-14778249.md"
+      }
+    ]
+  },
+  "smartphone-decimeter-2022": {
+    "domain": "Scientific ML",
+    "task": "Estimate precise smartphone positions from GNSS measurements.",
+    "techniques": [
+      {
+        "name": "Kalman filtering",
+        "path": "competitions/smartphone-decimeter-2022/solutions/team-8568314.md"
+      },
+      {
+        "name": "Factor-graph optimization",
+        "path": "competitions/smartphone-decimeter-2022/solutions/team-8570798.md"
+      },
+      {
+        "name": "Smoothing",
+        "path": "competitions/smartphone-decimeter-2022/solutions/team-8567211.md"
+      }
+    ]
+  },
+  "stable-diffusion-image-to-prompts": {
+    "domain": "Multimodal",
+    "task": "Infer the text prompts that generated a set of images.",
+    "techniques": [
+      {
+        "name": "Synthetic image–prompt pairs",
+        "path": "competitions/stable-diffusion-image-to-prompts/solutions/team-9887225.md"
+      },
+      {
+        "name": "CLIP fine-tuning",
+        "path": "competitions/stable-diffusion-image-to-prompts/solutions/team-10026098.md"
+      },
+      {
+        "name": "Embedding ensembles",
+        "path": "competitions/stable-diffusion-image-to-prompts/solutions/team-9885191.md"
+      }
+    ]
+  },
+  "stanford-ribonanza-rna-folding": {
+    "domain": "Scientific ML",
+    "task": "Predict per-position chemical reactivity profiles from RNA sequences.",
+    "techniques": [
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/stanford-ribonanza-rna-folding/solutions/team-10908187.md"
+      },
+      {
+        "name": "RNA structural features",
+        "path": "competitions/stanford-ribonanza-rna-folding/solutions/team-10908187.md"
+      },
+      {
+        "name": "Group-aware validation",
+        "path": "competitions/stanford-ribonanza-rna-folding/solutions/team-10884428.md"
+      }
+    ]
+  },
+  "stanford-rna-3d-folding": {
+    "domain": "Scientific ML",
+    "task": "Predict RNA three-dimensional structures from nucleotide sequences.",
+    "techniques": [
+      {
+        "name": "Template-based modeling",
+        "path": "competitions/stanford-rna-3d-folding/solutions/team-13413817.md"
+      },
+      {
+        "name": "Conformation selection",
+        "path": "competitions/stanford-rna-3d-folding/solutions/team-13425522.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/stanford-rna-3d-folding/solutions/team-13415686.md"
+      }
+    ]
+  },
+  "stanford-rna-3d-folding-2": {
+    "domain": "Scientific ML",
+    "task": "Predict the three-dimensional structure of RNA from its sequence.",
+    "techniques": [
+      {
+        "name": "Multiple sequence alignment",
+        "path": "competitions/stanford-rna-3d-folding-2/solutions/team-15075428.md"
+      },
+      {
+        "name": "Diffusion",
+        "path": "competitions/stanford-rna-3d-folding-2/solutions/team-15112992.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/stanford-rna-3d-folding-2/solutions/team-15112992.md"
+      }
+    ]
+  },
+  "tensorflow-great-barrier-reef": {
+    "domain": "CV",
+    "task": "Detect crown-of-thorns starfish in underwater imagery.",
+    "techniques": [
+      {
+        "name": "YOLO detectors",
+        "path": "competitions/tensorflow-great-barrier-reef/solutions/team-7775017.md"
+      },
+      {
+        "name": "Object tracking",
+        "path": "competitions/tensorflow-great-barrier-reef/solutions/team-7775017.md"
+      },
+      {
+        "name": "Model blending",
+        "path": "competitions/tensorflow-great-barrier-reef/solutions/team-7770709.md"
+      }
+    ]
+  },
+  "tlvmc-parkinsons-freezing-gait-prediction": {
+    "domain": "Time Series",
+    "task": "Detect freezing-of-gait events in wearable sensor recordings.",
+    "techniques": [
+      {
+        "name": "Temporal U-Net",
+        "path": "competitions/tlvmc-parkinsons-freezing-gait-prediction/solutions/team-10037644.md"
+      },
+      {
+        "name": "Recurrent sequence modeling",
+        "path": "competitions/tlvmc-parkinsons-freezing-gait-prediction/solutions/team-10038795.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/tlvmc-parkinsons-freezing-gait-prediction/solutions/team-10037644.md"
+      }
+    ]
+  },
+  "UBC-OCEAN": {
+    "domain": "CV",
+    "task": "Classify ovarian cancer histotypes from pathology images.",
+    "techniques": [
+      {
+        "name": "Pooling tile embeddings",
+        "path": "competitions/UBC-OCEAN/solutions/team-11053305.md"
+      },
+      {
+        "name": "ConvNeXt",
+        "path": "competitions/UBC-OCEAN/solutions/team-11068297.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/UBC-OCEAN/solutions/team-11025163.md"
+      }
+    ]
+  },
+  "ubiquant-market-prediction": {
+    "domain": "Time Series",
+    "task": "Predict investment returns from anonymized market features.",
+    "techniques": [
+      {
+        "name": "CatBoost regression",
+        "path": "competitions/ubiquant-market-prediction/solutions/team-8021093.md"
+      },
+      {
+        "name": "Transformer models",
+        "path": "competitions/ubiquant-market-prediction/solutions/team-8020945.md"
+      },
+      {
+        "name": "Prediction ensembles",
+        "path": "competitions/ubiquant-market-prediction/solutions/team-8020945.md"
+      }
+    ]
+  },
+  "um-game-playing-strength-of-mcts-variants": {
+    "domain": "Optimization",
+    "task": "Predict the relative strength of MCTS variants across board games.",
+    "techniques": [
+      {
+        "name": "CatBoost",
+        "path": "competitions/um-game-playing-strength-of-mcts-variants/solutions/team-12677028.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/um-game-playing-strength-of-mcts-variants/solutions/team-12598239.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/um-game-playing-strength-of-mcts-variants/solutions/team-12579072.md"
+      }
+    ]
+  },
+  "us-patent-phrase-to-phrase-matching": {
+    "domain": "NLP",
+    "task": "Predict semantic similarity between phrases in patent contexts.",
+    "techniques": [
+      {
+        "name": "DeBERTa",
+        "path": "competitions/us-patent-phrase-to-phrase-matching/solutions/team-8346627.md"
+      },
+      {
+        "name": "Group-aware validation",
+        "path": "competitions/us-patent-phrase-to-phrase-matching/solutions/team-8351854.md"
+      },
+      {
+        "name": "Pseudo-labeling",
+        "path": "competitions/us-patent-phrase-to-phrase-matching/solutions/team-8588646.md"
+      }
+    ]
+  },
+  "uspto-explainable-ai": {
+    "domain": "Optimization",
+    "task": "Construct compact Boolean patent-search queries that retrieve the target documents.",
+    "techniques": [
+      {
+        "name": "Simulated annealing",
+        "path": "competitions/uspto-explainable-ai/solutions/team-12017749.md"
+      },
+      {
+        "name": "Beam search",
+        "path": "competitions/uspto-explainable-ai/solutions/team-12015081.md"
+      },
+      {
+        "name": "Nearest neighbors",
+        "path": "competitions/uspto-explainable-ai/solutions/team-12018099.md"
+      }
+    ]
+  },
+  "uw-madison-gi-tract-image-segmentation": {
+    "domain": "CV",
+    "task": "Segment gastrointestinal organs in medical scans to guide radiation treatment.",
+    "techniques": [
+      {
+        "name": "U-Net",
+        "path": "competitions/uw-madison-gi-tract-image-segmentation/solutions/team-8511379.md"
+      },
+      {
+        "name": "Test-time augmentation",
+        "path": "competitions/uw-madison-gi-tract-image-segmentation/solutions/team-8493458.md"
+      },
+      {
+        "name": "Ensembling",
+        "path": "competitions/uw-madison-gi-tract-image-segmentation/solutions/team-8483053.md"
+      }
+    ]
+  },
+  "vesuvius-challenge-ink-detection": {
+    "domain": "CV",
+    "task": "Detect hidden ink in scans of an ancient scroll.",
+    "techniques": [
+      {
+        "name": "Volumetric slice selection",
+        "path": "competitions/vesuvius-challenge-ink-detection/solutions/team-10057603.md"
+      },
+      {
+        "name": "U-Net segmentation",
+        "path": "competitions/vesuvius-challenge-ink-detection/solutions/team-10057603.md"
+      },
+      {
+        "name": "Patch-based segmentation",
+        "path": "competitions/vesuvius-challenge-ink-detection/solutions/team-10057603.md"
+      }
+    ]
+  },
+  "vesuvius-challenge-surface-detection": {
+    "domain": "CV",
+    "task": "Detect scroll surfaces in volumetric scans for virtual unwrapping.",
+    "techniques": [
+      {
+        "name": "nnU-Net segmentation",
+        "path": "competitions/vesuvius-challenge-surface-detection/solutions/team-14737476.md"
+      },
+      {
+        "name": "Diffeomorphic refinement",
+        "path": "competitions/vesuvius-challenge-surface-detection/solutions/team-14729261.md"
+      },
+      {
+        "name": "Ensemble fusion",
+        "path": "competitions/vesuvius-challenge-surface-detection/solutions/team-14781079.md"
+      }
+    ]
+  },
+  "waveform-inversion": {
+    "domain": "Scientific ML",
+    "task": "Reconstruct subsurface properties from observed waveforms.",
+    "techniques": [
+      {
+        "name": "Synthetic data augmentation",
+        "path": "competitions/waveform-inversion/solutions/team-13702278.md"
+      },
+      {
+        "name": "U-Net inversion",
+        "path": "competitions/waveform-inversion/solutions/team-13702278.md"
+      },
+      {
+        "name": "Transformer backbones",
+        "path": "competitions/waveform-inversion/solutions/team-13636512.md"
+      }
+    ]
+  },
+  "womens-march-mania-2022": {
+    "domain": "Tabular",
+    "task": "Predict win probabilities for matchups in the women's college basketball tournament.",
+    "techniques": [
+      {
+        "name": "Gradient-boosted trees",
+        "path": "competitions/womens-march-mania-2022/solutions/team-8185773.md"
+      },
+      {
+        "name": "Team strength ratings",
+        "path": "competitions/womens-march-mania-2022/solutions/team-8220003.md"
+      },
+      {
+        "name": "Matchup feature engineering",
+        "path": "competitions/womens-march-mania-2022/solutions/team-8185773.md"
+      }
+    ]
+  },
+  "wsdm-cup-multilingual-chatbot-arena": {
+    "domain": "NLP",
+    "task": "Predict human preferences between chatbot responses across languages.",
+    "techniques": [
+      {
+        "name": "Knowledge distillation",
+        "path": "competitions/wsdm-cup-multilingual-chatbot-arena/solutions/team-12977052.md"
+      },
+      {
+        "name": "Quantization",
+        "path": "competitions/wsdm-cup-multilingual-chatbot-arena/solutions/team-13043088.md"
+      },
+      {
+        "name": "LoRA fine-tuning",
+        "path": "competitions/wsdm-cup-multilingual-chatbot-arena/solutions/team-13141566.md"
+      }
+    ]
+  }
+}
